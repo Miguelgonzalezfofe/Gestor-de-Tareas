@@ -1,0 +1,39 @@
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #cfd9ff 0%, #e3eafc 40%, #b1c4e9 100%);
+            transition: background 1s;
+        }
+        .completada { text-decoration: line-through; color: #888; }
+        .tarea-item {
+            transition: box-shadow 0.2s, transform 0.3s, background 0.3s;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.5s forwards;
+        }
+        .tarea-item:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transform: scale(1.02);
+            background: #e3eafc;
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .btn {
+            transition: box-shadow 0.2s, transform 0.2s;
+        }
+        .btn:active {
+            transform: scale(0.95);
+        }
+        .card {
+            transition: box-shadow 0.3s;
+        }
+        .card:hover {
+            box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+        }
+        footer {
+            transition: background 0.5s;
+        }
